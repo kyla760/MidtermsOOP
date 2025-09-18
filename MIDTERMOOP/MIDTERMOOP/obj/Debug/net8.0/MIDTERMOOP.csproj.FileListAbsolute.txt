@@ -1,0 +1,15 @@
+C:\Users\dongk\Desktop\midterm\MIDTERMOOP\MIDTERMOOP\bin\Debug\net8.0\MIDTERMOOP.exe
+C:\Users\dongk\Desktop\midterm\MIDTERMOOP\MIDTERMOOP\bin\Debug\net8.0\MIDTERMOOP.deps.json
+C:\Users\dongk\Desktop\midterm\MIDTERMOOP\MIDTERMOOP\bin\Debug\net8.0\MIDTERMOOP.runtimeconfig.json
+C:\Users\dongk\Desktop\midterm\MIDTERMOOP\MIDTERMOOP\bin\Debug\net8.0\MIDTERMOOP.dll
+C:\Users\dongk\Desktop\midterm\MIDTERMOOP\MIDTERMOOP\bin\Debug\net8.0\MIDTERMOOP.pdb
+C:\Users\dongk\Desktop\midterm\MIDTERMOOP\MIDTERMOOP\obj\Debug\net8.0\MIDTERMOOP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dongk\Desktop\midterm\MIDTERMOOP\MIDTERMOOP\obj\Debug\net8.0\MIDTERMOOP.AssemblyInfoInputs.cache
+C:\Users\dongk\Desktop\midterm\MIDTERMOOP\MIDTERMOOP\obj\Debug\net8.0\MIDTERMOOP.AssemblyInfo.cs
+C:\Users\dongk\Desktop\midterm\MIDTERMOOP\MIDTERMOOP\obj\Debug\net8.0\MIDTERMOOP.csproj.CoreCompileInputs.cache
+C:\Users\dongk\Desktop\midterm\MIDTERMOOP\MIDTERMOOP\obj\Debug\net8.0\MIDTERMOOP.sourcelink.json
+C:\Users\dongk\Desktop\midterm\MIDTERMOOP\MIDTERMOOP\obj\Debug\net8.0\MIDTERMOOP.dll
+C:\Users\dongk\Desktop\midterm\MIDTERMOOP\MIDTERMOOP\obj\Debug\net8.0\refint\MIDTERMOOP.dll
+C:\Users\dongk\Desktop\midterm\MIDTERMOOP\MIDTERMOOP\obj\Debug\net8.0\MIDTERMOOP.pdb
+C:\Users\dongk\Desktop\midterm\MIDTERMOOP\MIDTERMOOP\obj\Debug\net8.0\MIDTERMOOP.genruntimeconfig.cache
+C:\Users\dongk\Desktop\midterm\MIDTERMOOP\MIDTERMOOP\obj\Debug\net8.0\ref\MIDTERMOOP.dll
